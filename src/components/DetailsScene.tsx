@@ -732,7 +732,7 @@ export const DetailsScene = () => {
             style={{
               color: "var(--maroon)",
               textShadow: "0 2px 18px oklch(1 0 0 / 0.7)",
-              fontSize: "clamp(2.0rem, 8vw, 4rem)",
+              fontSize: "clamp(2.0rem, 6vw, 3rem)",
             }}
           >
             Jatinder
